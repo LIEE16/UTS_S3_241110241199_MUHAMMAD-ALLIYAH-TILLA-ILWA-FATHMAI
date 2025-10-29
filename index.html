@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Data Mahasiswa</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="left-panel form-box">
+            <h2>Input Data Mahasiswa</h2>
+            <form id="dataForm">
+                <div>
+                    <label for="nama">Nama Lengkap:</label>
+                    <input type="text" id="nama" name="nama" required placeholder="nama lengkap">
+                </div>
+                <div>
+                    <label for="nim">NIM:</label>
+                    <input type="text" id="nim" name="nim" required placeholder="contoh nim: 24xxxxxx">
+                </div>
+                <div>
+                    <label for="semester">Semester:</label>
+                    <input type="number" id="semester" name="semester" min="1" max="14" required>
+                </div>
+                <div>
+                    <label for="prodi">Program Studi:</label>
+                    <select id="prodi" name="prodi" required>
+                        <option value="">-- Pilih Program Studi --</option>
+                        <option value="Teknik Informatika">Teknik Informatika</option>
+                        <option value="Sistem Informasi">Sistem Informasi</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="contoh aliganteng@gmail.com">
+                </div>
+                
+                <div>
+                    <button type="submit">Kirim Data</button>
+                    <span class="disclaimer-text">Isi data mahasiswa dengan benar</span>
+                </div>
+            </form>
+        </div>
+        
+        <div class="right-panel">
+            
+            <div class="info-box">
+                <h2>Informasi Pengiriman</h2>
+                <h3>Apa yang terjadi saat Anda klik "Kirim Data?"</h3>
+                <ul>
+                    <li>Data ditampilkan di console</li>
+                    <li>Data disimpan di array</li>
+                    <li>Jumlah data di-update</li>
+                    <li>Form akan kosong kembali</li>
+                </ul>
+                <hr>
+                </div>
+            
+            <div class="table-box">
+                <h2>Tabel Mahasiswa</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama</th>
+                            <th>Info (Prodi & Semester)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        </tbody>
+                </table>
+            </div>
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
